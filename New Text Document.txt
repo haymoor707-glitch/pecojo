@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>PECO — Professional Engineers Co.</title>
+<meta name="description" content="PECO - Industrial instruments, electromechanical machines, compressors, boilers, burners, O2/N2 generators, data loggers." />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f6f8fa; --card:#ffffff; --brand:#0b4f78; --muted:#6b7280; --accent:#2b7aa3;
+    --container:1100px;
+  }
+  *{box-sizing:border-box}
+  body{font-family:Inter,system-ui,Arial; margin:0; background:var(--bg); color:#0f1724; -webkit-font-smoothing:antialiased}
+  header{background:#fff; box-shadow:0 1px 8px rgba(15,23,36,0.06); position:sticky; top:0; z-index:40}
+  .wrap{max-width:var(--container); margin:0 auto; padding:18px; display:flex; align-items:center; justify-content:space-between; gap:12px}
+  .brand{display:flex; gap:12px; align-items:center}
+  .logo{width:46px; height:46px; background:linear-gradient(135deg,var(--brand),var(--accent)); border-radius:6px; display:flex; align-items:center; justify-content:center; color:#fff; font-weight:700}
+  nav{display:flex; gap:14px; align-items:center}
+  nav a{color:var(--muted); text-decoration:none; font-weight:600; font-size:15px}
+  .cta{background:var(--brand); color:#fff; padding:10px 14px; border-radius:8px; text-decoration:none; font-weight:600}
+  .hero{background:linear-gradient(180deg,rgba(11,79,120,0.06),transparent); padding:56px 18px}
+  .hero-grid{max-width:var(--container); margin:0 auto; display:grid; grid-template-columns:1fr 420px; gap:28px; align-items:center}
+  .headline{font-size:28px; line-height:1.05; color:var(--brand); margin:0 0 12px}
+  .sub{color:var(--muted); margin:0 0 20px}
+  .btns{display:flex; gap:10px}
+  .main-btn{background:var(--brand); color:#fff; padding:12px 16px; border-radius:8px; text-decoration:none; font-weight:600}
+  .outline{border:1px solid #d1e6f2; padding:11px 14px; border-radius:8px; text-decoration:none; color:var(--brand); background:#fff}
+  .card{background:var(--card); padding:18px; border-radius:12px; box-shadow:0 6px 18px rgba(11,79,120,0.04)}
+  .specs{display:grid; grid-template-columns:repeat(2,1fr); gap:10px; margin-top:14px}
+  .spec{padding:8px 10px; border-radius:8px; background:#fbfdff; font-weight:600; color:var(--brand); font-size:14px}
+  section{max-width:var(--container); margin:34px auto; padding:0 18px}
+  h2{color:var(--brand); margin:0 0 14px}
+  p.lead{color:var(--muted); margin:0 0 8px}
+  .grid-3{display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px}
+  .service{background:var(--card); padding:14px; border-radius:10px; box-shadow:0 6px 18px rgba(11,79,120,0.03)}
+  .brands{display:flex; gap:14px; flex-wrap:wrap; align-items:center}
+  .brand-logo{width:120px; height:56px; background:#f1f5f9; border-radius:8px; display:flex; align-items:center; justify-content:center; color:var(--muted); font-weight:600}
+  .contact-grid{display:grid; grid-template-columns:1fr 360px; gap:18px}
+  label{display:block; font-size:13px; margin-bottom:6px; color:var(--muted)}
+  input, textarea{width:100%; padding:10px; border-radius:8px; border:1px solid #e6eef6; font-size:14px}
+  textarea{min-height:120px; resize:vertical}
+  footer{padding:22px 18px; background:#fff; margin-top:30px; box-shadow:0 -1px 8px rgba(15,23,36,0.03)}
+  .small{font-size:13px; color:var(--muted)}
+  /* mobile */
+  .menu-toggle{display:none; cursor:pointer}
+  @media (max-width:880px){
+    .hero-grid{grid-template-columns:1fr; text-align:center}
+    nav{display:none}
+    .menu-toggle{display:block}
+    .card{margin-top:18px}
+    .contact-grid{grid-template-columns:1fr}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <div class="logo">PE</div>
+      <div>
+        <div style="font-weight:700">PECO</div>
+        <div style="font-size:13px;color:var(--muted)">Professional Engineers Co.</div>
+      </div>
+    </div>
+
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#brands">Brands</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div style="display:flex;gap:10px;align-items:center">
+      <a class="cta" href="tel:+96264385767">+962 6 4385767</a>
+      <div class="menu-toggle" id="menuToggle" aria-label="menu">☰</div>
+    </div>
+  </div>
+</header>
+
+<main id="home" class="hero">
+  <div class="hero-grid">
+    <div>
+      <h1 class="headline">Industrial Engineering Solutions Since 1994</h1>
+      <p class="sub">Instrumentation, electromechanical equipment, compressors, boilers, burners, O₂/N₂ generators, and data logging — serving Jordan and the region with expert technical support.</p>
+      <div class="btns">
+        <a class="main-btn" href="#services">Our Services</a>
+        <a class="outline" href="#contact">Request Quote</a>
+      </div>
+
+      <div style="margin-top:20px; display:flex; gap:10px; flex-wrap:wrap">
+        <div class="spec">Fast delivery</div>
+        <div class="spec">Technical support</div>
+        <div class="spec">Warranty 1–5 yrs</div>
+        <div class="spec">Spare parts</div>
+      </div>
+    </div>
+
+    <div class="card">
+      <strong>Contact</strong>
+      <p class="small" style="margin-top:8px">Hay Nazzal – Aldoustor St., Building #195, Amman, Jordan</p>
+      <p class="small">Phone: +962 6 4385767 / 4386757</p>
+      <p class="small">Email: <a href="mailto:info@pecojo.com">info@pecojo.com</a></p>
+      <div style="margin-top:12px">
+        <a class="main-btn" href="#contact">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<section id="about">
+  <h2>About PECO</h2>
+  <p class="lead">Established in 1994, PECO provides industrial instruments, electromechanical machines, spare parts and technical services across Jordan and the wider region. Our engineers deliver installation, commissioning and after-sales support for leading international brands.</p>
+  <div style="margin-top:12px" class="grid-3">
+    <div class="service"><strong>Mission</strong><p class="small">Deliver high-quality engineering products and reliable technical support to industrial clients across the region.</p></div>
+    <div class="service"><strong>Vision</strong><p class="small">Become the region’s most trusted engineering solutions partner.</p></div>
+    <div class="service"><strong>Markets</strong><p class="small">Industry, hospitals, pharma, universities, power, government, contractors.</p></div>
+  </div>
+</section>
+
+<section id="services">
+  <h2>Services & Products</h2>
+  <p class="lead">We supply, install and service a broad range of industrial systems.</p>
+  <div class="grid-3" style="margin-top:12px">
+    <div class="service"><strong>Air Compressors</strong><p class="small">Piston, screw and turbo compressors with complete air preparation and controls.</p></div>
+    <div class="service"><strong>Boilers & Burners</strong><p class="small">Industrial steam and hot water boilers, burners, combustion controls and spare parts.</p></div>
+    <div class="service"><strong>Pumps & Flow</strong><p class="small">Industrial pumps, screw pumps, progressive cavity and measurement systems.</p></div>
+    <div class="service"><strong>Gas & Pressure</strong><p class="small">Gas regulation, meters and pressure instrumentation.</p></div>
+    <div class="service"><strong>Vibration & Alignment</strong><p class="small">Condition monitoring, shaft alignment and maintenance tools.</p></div>
+    <div class="service"><strong>O₂ / N₂ Generators</strong><p class="small">PSA oxygen and nitrogen generators sized for industrial applications.</p></div>
+    <div class="service"><strong>Thermal Imaging</strong><p class="small">Thermal cameras for inspection and diagnostics.</p></div>
+    <div class="service"><strong>Data Logging</strong><p class="small">PECO data logger for multi-sensor monitoring and long-term storage.</p></div>
+  </div>
+</section>
+
+<section id="brands">
+  <h2>Brands We Represent</h2>
+  <div class="brands" style="margin-top:12px">
+    <div class="brand-logo">ALMiG</div>
+    <div class="brand-logo">Cochran</div>
+    <div class="brand-logo">Oilon</div>
+    <div class="brand-logo">Gestra</div>
+    <div class="brand-logo">Kromschroeder</div>
+    <div class="brand-logo">PRUFTECHNIK</div>
+    <div class="brand-logo">Roper</div>
+    <div class="brand-logo">KRAL</div>
+    <div class="brand-logo">IGS</div>
+    <div class="brand-logo">PECO Logger</div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Selected Projects</h2>
+  <p class="lead">(Add project case studies here — images, short description, products used.)</p>
+</section>
+
+<section id="contact">
+  <h2>Contact & Request a Quote</h2>
+  <div class="contact-grid" style="margin-top:12px">
+    <div>
+      <p class="small">Email: <a href="mailto:info@pecojo.com">info@pecojo.com</a> | Phone: +962 6 4385767</p>
+      <!-- Default: mailto form. It opens user's email client with the message. -->
+      <form onsubmit="location.href='mailto:info@pecojo.com?subject=Quotation%20Request&body='+encodeURIComponent('Name: '+this.name.value+'%0ACompany: '+this.company.value+'%0APhone: '+this.phone.value+'%0AMessage:%0A'+this.message.value); return false;">
+        <label for="name">Name</label>
+        <input id="name" name="name" required placeholder="Your full name">
+        <label for="company">Company</label>
+        <input id="company" name="company" placeholder="Company (optional)">
+        <label for="phone">Phone</label>
+        <input id="phone" name="phone" placeholder="Phone">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" placeholder="Tell us about your requirements" required></textarea>
+        <div style="margin-top:10px">
+          <button type="submit" class="main-btn">Send Email</button>
+          <!-- To use Formspree (server-based), uncomment the line below and replace FORM_ID. Then remove the onsubmit above.
+          <form action="https://formspree.io/f/FORM_ID" method="POST"> ... </form>
+          -->
+        </div>
+      </form>
+    </div>
+
+    <div class="card">
+      <strong>Office</strong>
+      <p class="small" style="margin-top:8px">Hay Nazzal – Aldoustor St., Building #195, Amman, Jordan</p>
+      <p class="small">Phone: +962 6 4385767 / 4386757</p>
+      <p class="small">Fax: +962 6 4384439</p>
+      <p class="small">Email: <a href="mailto:info@pecojo.com">info@pecojo.com</a></p>
+      <div style="margin-top:12px">
+        <a class="outline" href="https://www.google.com/maps/search/Hay+Nazzal+Amman" target="_blank" rel="noopener">Open in Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap" style="justify-content:space-between;">
+    <div class="small">© <span id="year"></span> PECO — Professional Engineers Co. All rights reserved.</div>
+    <div class="small">Designed for fast deployment • info@pecojo.com</div>
+  </div>
+</footer>
+
+<script>
+  // small helpers: year, mobile menu toggle, smooth scroll
+  document.getElementById('year').textContent = new Date().getFullYear();
+  // Mobile menu
+  const toggle = document.getElementById('menuToggle');
+  toggle.addEventListener('click', () => {
+    const nav = document.getElementById('nav');
+    if (nav.style.display === 'flex') nav.style.display = '';
+    else nav.style.display = 'flex';
+  });
+  // smooth links
+  document.querySelectorAll('a[href^="#"]').forEach(a=>{
+    a.addEventListener('click', e=>{
+      e.preventDefault();
+      const targ = document.querySelector(a.getAttribute('href'));
+      if(targ) targ.scrollIntoView({behavior:'smooth', block:'start'});
+    });
+  });
+</script>
+
+</body>
+</html>
